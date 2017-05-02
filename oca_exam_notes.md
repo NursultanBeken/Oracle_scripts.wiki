@@ -28,3 +28,15 @@ The shared pool contains
 
 When will LGWR flush the log buffer to disk? On COMMIT; when
 the buffer is one-third full; just before DBWn writes.
+
+When do full checkpoints occur? Only on request, or as part of an
+orderly database shutdown.
+
+What three file types must be present in a database? The
+controlfile, the online redo log files, and any number of datafiles.
+
+Every database must have at least two online redo log file groups
+to function. Each group should have at least two members for safety.
+
+Server processes read from the datafiles; DBWn writes to
+datafiles.
