@@ -40,3 +40,7 @@ to function. Each group should have at least two members for safety.
 
 Server processes read from the datafiles; DBWn writes to
 datafiles.
+
+SYSDBA and SYSOPER are not users; they are privileges that can
+be granted to users. By default, only user SYS has these privileges until they
+are deliberately granted to other users.
