@@ -1,4 +1,4 @@
-шаг 1 поставить unixODBC
+# шаг 1 поставить unixODBC
 Во первых проверить может уже установлено
 чекнуть версию установленного unixODBC
 isql --version
@@ -15,7 +15,7 @@ ls -l /usr/lib64/libodbc*
 odbc_config --version --longodbcversion --cflags --ulen --libs --odbcinstini --odbcini
 odbcinst -j
 isql --version
-шаг 2 поставить Microsoft ODBC Driver 
+# шаг 2 поставить Microsoft ODBC Driver 
 Скачиваем архив https://www.microsoft.com/en-us/download/details.aspx?id=36437
 переходим в папку с архивом
 tar -xz -f msodbcsql-11.0.2270.0.tar.gz
