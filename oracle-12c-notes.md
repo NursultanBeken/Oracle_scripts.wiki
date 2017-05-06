@@ -5,14 +5,17 @@ Shutdown and StartUp
 
 enter sqlplus
 
-`shutdown normal`
+```{engine='sh'}
+ shutdown normal
+```
 
 
 as oracle user in cmd
-
+```{engine='sh'}
 lsnrctl start  
 sqlplus /nolog  
 SQL>connect /as sysdba  
 SQL>startup nomount  
 SQL>alter database mount  
 SQL>alter database open
+```
