@@ -10,9 +10,9 @@ enter sqlplus
 
 as oracle user in cmd
 
-`lsnrctl start`
-`sqlplus /nolog`
-`SQL>connect /as sysdba`
-`SQL>startup nomount`
-`SQL>alter database mount`
-`SQL>alter database open`
+lsnrctl start  
+sqlplus /nolog  
+SQL>connect /as sysdba  
+SQL>startup nomount  
+SQL>alter database mount  
+SQL>alter database open
