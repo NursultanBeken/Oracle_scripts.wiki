@@ -20,6 +20,7 @@ It may, optionally, also contain
 The size of the log buffer is static, fixed at instance startup. It
 cannot be automatically managed.
 
+
 The shared pool contains
 • The library cache
 • The data dictionary cache
@@ -43,4 +44,11 @@ datafiles.
 
 SYSDBA and SYSOPER are not users; they are privileges that can
 be granted to users. By default, only user SYS has these privileges until they
-are deliberately granted to other users.
+are deliberately granted to other users.  
+
+
+Which protocols can Oracle Net 11g use?  
+TCP SDP TCP with secure sockets  Named Pipes  
+
+Multiple listeners can share one network interface card.  
+Many listeners can shared one address, if they use different ports.  
