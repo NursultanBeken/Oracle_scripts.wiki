@@ -51,4 +51,11 @@ Which protocols can Oracle Net 11g use?
 TCP SDP TCP with secure sockets  Named Pipes  
 
 Multiple listeners can share one network interface card.  
-Many listeners can shared one address, if they use different ports.  
+Many listeners can shared one address, if they use different ports.    
+
+Stack space is not part of the UGA and therefore does not go into
+the SGA  
+Oracle will spawn additional shared servers on demand.  
+Dispatchers don’t handle the work of users’ requests; they only interface
+between user processes and queues.  
+Listeners load-balance connections across dispatchers.  
