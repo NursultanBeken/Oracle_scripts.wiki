@@ -59,3 +59,12 @@ Oracle will spawn additional shared servers on demand.
 Dispatchers don’t handle the work of users’ requests; they only interface
 between user processes and queues.  
 Listeners load-balance connections across dispatchers.  
+
+### quota  
+A quota is the amount of space in a tablespace that the schema objects of a user are
+allowed to occupy. You can create objects and allocate extents to them until the quota
+is reached. If you have no quota on a tablespace, you cannot create any objects at all.
+Quotas can be changed at any time by an administrator user with sufficient privileges.
+If a user’s quota is reduced to below the size of their existing objects (or even reduced
+to zero), the objects will survive and will still be usable, but they will not be permitted
+to get any bigger.
