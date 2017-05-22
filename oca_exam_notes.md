@@ -67,4 +67,7 @@ is reached. If you have no quota on a tablespace, you cannot create any objects 
 Quotas can be changed at any time by an administrator user with sufficient privileges.
 If a user’s quota is reduced to below the size of their existing objects (or even reduced
 to zero), the objects will survive and will still be usable, but they will not be permitted
-to get any bigger.
+to get any bigger.  
+
+Enable Oracle-Managed Files for datafile creation:  
+ ALTER SYSTEM SET DB_CREATE_FILE_DEST = '/u01/app/oracle/oradata/oca12c/';
