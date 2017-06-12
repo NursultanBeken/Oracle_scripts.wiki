@@ -71,3 +71,10 @@ to get any bigger.
 
 Enable Oracle-Managed Files for datafile creation:  
  ALTER SYSTEM SET DB_CREATE_FILE_DEST = '/u01/app/oracle/oradata/oca12c/';
+
+because LGWR always writes ahead of DBWn, and because it  
+writes in real time on commit, there will always be enough information in the redo  
+stream to reconstruct any committed changes that had not been written to the datafiles,  
+and to roll back any uncommitted changes that had been written to the data files.  
+This instance recovery mechanism of redo and rollback makes it absolutely impossible  
+to corrupt an Oracle database—so long as there has been no physical damage.  
