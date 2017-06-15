@@ -78,3 +78,9 @@ stream to reconstruct any committed changes that had not been written to the dat
 and to roll back any uncommitted changes that had been written to the data files.  
 This instance recovery mechanism of redo and rollback makes it absolutely impossible  
 to corrupt an Oracle database—so long as there has been no physical damage.  
+## The PMON
+background process periodically polls all the server processes, to ascertain the state of the  
+session. If a server process reports that it has lost contact with its user process, PMON will  
+tidy up. If the session were in the middle of a transaction, PMON will roll back the  
+transaction and release any locks held by the session. Then it will terminate the server  
+process and release the PGA back to the operating system.  
