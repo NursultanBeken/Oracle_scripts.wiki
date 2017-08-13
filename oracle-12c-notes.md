@@ -19,3 +19,5 @@ SQL>startup nomount
 SQL>alter database mount  
 SQL>alter database open
 ```
+Проверить статус БД   
+ SELECT INSTANCE_NAME, STATUS, DATABASE_STATUS FROM V$INSTANCE;  
