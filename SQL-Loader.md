@@ -16,3 +16,7 @@ trailing nullcols
 (first,last)  
   
 [oracle@localhost ~]$ sqlldr cdm/Orion123 control=names.ctl  
+
+sqlldr cdm/Orion123 control=names.ctl external_table=generate_only  
+
+
